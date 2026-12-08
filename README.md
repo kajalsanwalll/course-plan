@@ -22,11 +22,10 @@ NPTEL Course - 1 credit HS/HG (july) // 4 weeks
 May term Future
 ---
 
-Biomedical ES — 4 credits.     
 Managerial economics.   // 4 credits.      
 NPTEL Course - 3 credits (july) // 12 weeks     
 
 Sept term Open Electives
 --
 
-Managerial economics.   // 4 credits
+Biomedical ES — 4 credits.     
