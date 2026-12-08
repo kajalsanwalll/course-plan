@@ -16,13 +16,14 @@ Future Courses Jan
 --
 
 IoT — 4 credits.    
-Power Management of ES — 4 credits.         
+Power Management of ES — 4 credits.       
+NPTEL Course - 1 credit HS/HG (july) // 4 weeks       
 
 May term Future
 ---
 
-Biomedical ES — 4 credits.      
-NPTEL Course - 1 credit HS/HG (july) // 4 weeks       
+Biomedical ES — 4 credits.     
+Managerial economics.   // 4 credits.      
 NPTEL Course - 3 credits (july) // 12 weeks     
 
 Sept term Open Electives
