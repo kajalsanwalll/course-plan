@@ -28,4 +28,4 @@ NPTEL Course - 3 credits (july) // 12 weeks
 Sept term Open Electives
 --
 
-Computer Networks.   // 4 credits
+Managerial economics.   // 4 credits
